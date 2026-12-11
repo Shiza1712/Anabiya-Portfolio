@@ -1,0 +1,36 @@
+ANABIYA SIDDIQUI
+Full Stack Developer
+Maharashtra, India
+
+PROFILE
+Recent Graduate in Information Technology  and freelance full-stack developer since 2022. Builds practical digital experiences across healthcare, education, engineering, and NGOs, with a keen interest in healthcare technology.
+
+TECHNOLOGIES
+Frontend: JavaScript, TypeScript, React.js, Next.js, HTML, CSS
+Backend: Node.js, Laravel, PHP, C# / .NET, REST APIs
+Databases: MySQL, MongoDB, Database Design
+Tools: Git / GitHub, Unit Testing, Debugging, Documentation
+
+EXPERIENCE
+Freelance Full-Stack Developer | 2022 – Present
+Delivered websites and web applications for 5+ clients across healthcare, education, engineering, and NGOs.
+
+EDUCATION
+B.Tech in Information Technology | 2023 – 2027 (Expected)
+IICT, MGM University
+
+Diploma in Computer Science Engineering | 2020 – 2023
+P.E.S Polytechnic | 78%
+
+SELECTED PROJECTS
+Hospital Management System — Zainab Brain Clinic
+Custom UI components, report charts, and prescription history. C#, .NET, Windows Forms.
+
+B Mart — Grocery Distribution Platform
+OTP sign-in, stock tracking, and role-based access. Laravel, MySQL, Livewire.
+
+Campus Study Assistant — AI-powered learning tool
+Syllabus and past papers with question generation. Python, LangChain, Streamlit.
+
+Water Supply Management — Academic Project
+Tanker management and geo-tagged leak reports. AI, Geo-tagging, Ollama.
